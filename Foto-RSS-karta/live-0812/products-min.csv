@@ -1,0 +1,24 @@
+﻿id,kb_code,slug,category,image_file,is_published,is_manual
+00c8aa75-d9f1-44ed-8b6f-1f279945b332,,stanok-specjalenyi-lentobandazjrovocnyi-modelj-rt5001,ЖД отрасль,,True,False
+0113b153-9d65-42ca-9280-fc36e3d1711b,,stanok-specjalenyi-tokarno-nakatnoi-modele-rt30102,ЖД отрасль,,True,False
+0452339e-63ea-4269-92af-c2ba997d2c90,,stanok-tokarno-vjntoreznyi-modele-16k40,Токарно-винторезные,,True,False
+0c34dc35-1bfd-466a-8dcd-d1d02cb89bff,,stanok-tokarno-vjntoreznyi-modele-rt117,Токарно-винторезные,,True,False
+156dd968-babf-4f60-8907-5479f02d6ba2,,stanok-tokarnyi-patronno-centrovoi-s-cpu-16m30f3,С ЧПУ,,True,False
+33962f2a-59cd-4531-9ba0-29415864dc66,RSS-00568,tokarnyi-stanok-16k30,Токарно-винторезные,796c49aa-5858-48f6-a9c1-2fb02573227a,False,False
+4ba7529e-2f0b-4e7f-ae3b-5e83051a1718,,stanok-tokarno-vjntoreznyi-modele-rt817,Токарно-винторезные,,True,False
+61aa4046-e6bb-4bc1-a493-0e2325c8253c,RSS-04981,tokarno-vjntoreznyi-stanok-tazelyi-1a64,Токарно-винторезные,796c49aa-5858-48f6-a9c1-2fb02573227a,False,False
+62555321-e02d-4d78-8f09-f55e88f28d3d,RSS-00006,stanok-tokarno-vintoreznyi-16r-40,Токарно-винторезные,796c49aa-5858-48f6-a9c1-2fb02573227a,False,False
+6cafab8a-cc34-461b-8243-fa33c0854033,,stanok-tokarno-vjntoreznyi-modele-1m63n-djp-300-163-1m63,Токарно-винторезные,,True,False
+6e42a0f7-02b2-4de6-b17f-c46777052019,,stanok-specjalenyi-tokarno-nakatnoi-modele-rt301,ЖД отрасль,,True,False
+784f97ee-8dcf-43c7-9bca-a19bb7288d86,,stanok-trubonareznoi-modele-rt783,Трубонарезные,,True,False
+8ca4e393-1f45-440f-a31e-8d54e68f2c1f,,stanok-tokarno-vjntoreznyi-modele-rt317,Токарно-винторезные,,True,False
+8f439457-ddf0-4523-93ca-1848f5f42e04,,specjalenye-nakatnye-uprocnausje-j-sglazjvausje-roljkj-rt301-rt30101-rt30102-kz1842-kz1843,ЖД отрасль,,True,False
+98ed56e9-34e5-403c-8443-d6330f96d451,,stanok-specjalenyi-trubonareznoi-modelei-1a983-1n983,Трубонарезные,,True,False
+afbe4ab7-cf40-4fd1-98d7-5a7fd91df5bd,,stanok-specjalenyi-tokarno-nakatnoi-modelj-rt917,ЖД отрасль,,True,False
+c1348e21-f07a-444d-a175-544b3658a4c9,,stanok-tokarnyi-patronno-centrovoi-s-cpu-rt755f3,С ЧПУ,,True,False
+c45efb86-0fba-4dc9-913e-b2aed775fbb0,,stanok-specjalenyi-bandazjrovocnyi-modele-rt5003,ЖД отрасль,,True,False
+c5a5df61-7c29-49ed-844c-e9281a86dc19,,stanok-tokarno-vjntoreznyi-modele-16r25,Токарно-винторезные,,True,False
+d504ac58-ca53-4ff9-99c2-0b0b954b2132,,stanok-tokarnyi-patronno-centrovoi-s-cpu-16a20f3,С ЧПУ,,True,False
+da8ef68c-c656-4aa0-8004-cd0153e130ba,,tokarno-vjntoreznyi-stanok-1n65-on-ze-tokarnyi-stanok-djp-500-165-1m65,Токарно-винторезные,,True,False
+f8079746-926a-4c1b-820c-df4bf766cc4e,,stanok-specjalenyi-bandazjrovocnyi-modele-rt5004,ЖД отрасль,,True,False
+ff3ec396-a8d8-4815-a78d-9cf9cc636d0d,,1m63-cnc,Turning,,False,False
