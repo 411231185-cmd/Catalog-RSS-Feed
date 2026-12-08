@@ -1,0 +1,8 @@
+{
+ "book": "BazaRSSExel-Directus-wave11-09-12.xlsx",
+ "book_sha256": "14f28e35609bba60b819e1d72bdd4679e5715e6a1353cf55a4208a9be8601e03",
+ "hold_file": "HOLD-ALL.csv",
+ "hold_sha256": "035fa63af3975ec2415caca2c91a2ede18058ec1d28a35bc0461351a71bfc543",
+ "triage_file": "book-triage.csv",
+ "triage_sha256": "b2d41ca78e7c9ca1afbeccc4725d3e753c4de01b40955045bc94b74c5b596aa0"
+}
